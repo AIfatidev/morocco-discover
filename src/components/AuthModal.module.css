@@ -1,0 +1,89 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(11, 22, 26, 0.58);
+  backdrop-filter: blur(6px);
+}
+
+.modal {
+  position: relative;
+  width: min(410px, 100%);
+  padding: 34px;
+  border: 1px solid rgba(255,255,255,0.36);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 28px 70px rgba(0,0,0,0.24);
+}
+
+.modal h2 {
+  margin-bottom: 7px;
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.sub {
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.input {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 12px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: 0;
+  background: var(--surface-alt);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: rgba(15,118,110,0.5);
+  box-shadow: 0 0 0 4px rgba(15,118,110,0.09);
+}
+
+.error {
+  margin-bottom: 10px;
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.toggle {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.toggle button {
+  background: transparent;
+  color: var(--brand);
+  font-weight: 800;
+}

@@ -1,0 +1,1 @@
+export { getPlaceImage } from './placeImages';
